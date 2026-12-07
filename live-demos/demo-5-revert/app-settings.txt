@@ -1,0 +1,4 @@
+app_name = "MSP-GitHub-Demo"
+environment = "production"
+maintenance_mode = false
+max_upload_mb = 25

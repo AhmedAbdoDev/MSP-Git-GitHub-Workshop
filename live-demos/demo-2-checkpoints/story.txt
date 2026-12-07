@@ -1,0 +1,4 @@
+Chapter 1: The Beginning
+========================
+Today at MSP Tech Club - ASU, we initialized our local Git repository.
+We checked git status (red untracked -> green staged) and committed Chapter 1.

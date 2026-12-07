@@ -1,0 +1,9 @@
+# Dependencies & packages
+node_modules/
+
+# Secret keys & environment variables
+.env
+
+# OS junk & log files
+.DS_Store
+*.log

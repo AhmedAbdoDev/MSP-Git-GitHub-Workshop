@@ -1,0 +1,13 @@
+MSP Tech Club - ASU | Live Demo 1: Terminal in Action
+====================================================
+Workspace folder: msp-workshop/
+Files: notes.txt, index.html
+
+Live commands (Slide 7):
+$ cd Desktop
+$ mkdir msp-workshop
+$ cd msp-workshop
+$ touch notes.txt index.html
+$ ls -l
+$ rm notes.txt
+$ clear

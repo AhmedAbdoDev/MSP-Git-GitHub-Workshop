@@ -1,0 +1,3 @@
+title = "MSP ASU"
+club = "MSP Tech Club - ASU"
+motto = "Knowledge Shared, Knowledge Squared"
