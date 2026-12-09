@@ -29,6 +29,8 @@ This workshop takes you from zero experience in the command line to collaboratin
 - Connect a local repo to **GitHub**, configure `.gitignore`, and push code.
 - Collaborate using **Branches**, **Pull Requests (PRs)**, **Merge Conflict** resolution, and team-safe **`git revert`**.
 
+> **[View Presentation Slides](https://docs.google.com/presentation/d/14KodHIAqDn0DQ-AEpu0c0z7FesXe9WuC)**
+
 ---
 
 ## Speakers
@@ -119,6 +121,7 @@ Explore these three Git topics next (from our **Topics to Search** slide):
 - **Stash** (`git stash`) for temporarily shelving uncommitted work
 
 Helpful documentation:
+- **[View Presentation Slides](https://docs.google.com/presentation/d/14KodHIAqDn0DQ-AEpu0c0z7FesXe9WuC)**
 - [Pro Git Book (Free Official Guide)](https://git-scm.com/book/en/v2)
 - [GitHub Docs: Get Started](https://docs.github.com/en/get-started)
 - [Learn Git Branching (Interactive Visual Sandbox)](https://learngitbranching.js.org/)
