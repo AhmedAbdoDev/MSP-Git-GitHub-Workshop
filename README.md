@@ -31,6 +31,8 @@ This workshop takes you from zero experience in the command line to collaboratin
 
 > **[View Presentation Slides](https://docs.google.com/presentation/d/14KodHIAqDn0DQ-AEpu0c0z7FesXe9WuC)**
 
+> **[View Youtube Video](https://www.youtube.com/watch?v=Zv-JTSmXYd4)**
+
 ---
 
 ## Speakers
